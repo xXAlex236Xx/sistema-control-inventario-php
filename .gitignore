@@ -1,0 +1,46 @@
+# Sistema operativo Windows
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs y temporales
+*.log
+logs/
+tmp/
+temp/
+
+# Archivos comprimidos o respaldos
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+*.bak
+*.backup
+
+# Videos
+*.mp4
+*.mov
+*.avi
+
+# Dependencias futuras
+vendor/
+node_modules/
+
+# Variables de entorno
+.env
+.env.*
+config/db.local.php
+config/*.local.php
+
+# Build
+coverage/
+build/
+dist/
